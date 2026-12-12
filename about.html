@@ -4,63 +4,101 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Oghuz Hasanli</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lora:wght@400;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="js/tailwind-config.js"></script>
-<link rel="icon" type="image/png" href="assets/logo.png">
+<meta name="description" content="Education, awards, volunteering and skills of Oghuz Hasanli, IT student at ADA University.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<meta name="theme-color" content="#0d0919">
 </head>
-<body class="flex min-h-screen flex-col bg-night font-body text-base leading-relaxed sm:text-lg text-[#f3ead3]">
+<body>
+<a class="skip" href="#main">Skip to content</a>
 <header id="site-header"></header>
-<main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6 sm:py-12">
-<h1 class="font-display text-5xl leading-none sm:text-6xl tracking-wider text-gold drop-shadow-[4px_4px_0_#c8203f] md:text-8xl">About me</h1>
+<main id="main">
+<h1 class="page-title">About me</h1>
+<div class="about-grid">
+  <nav class="toc" aria-label="On this page">
+    <ul>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#awards">Honors and awards</a></li>
+      <li><a href="#volunteering">Volunteering</a></li>
+      <li><a href="#skills">Skills and languages</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+  </nav>
 
-<h2 class="mb-4 mt-10 font-display text-3xl sm:mt-14 sm:text-4xl tracking-wider text-gold">Education</h2>
-<ol class="ml-2 space-y-6 border-l-4 border-gold pl-6">
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><span class="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-gold"><span>ADA University</span><span class="whitespace-nowrap text-base font-normal">Sep 2026 &ndash; Present</span></span>BS in Information Technology. Coursework so far: SITE1101, CSCI1101.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><span class="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-gold"><span>TDV Baku Turkish Lyceum</span><span class="whitespace-nowrap text-base font-normal">Sep 2020 &ndash; Jun 2026</span></span>GPA 5.0 / 5.0.<br> Special High School Diploma (Golden Badge), plus an Honor Certificate every year. <br> Focus: mathematics, computer science, physics.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><span class="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-gold"><span>School-Lyceum 72 after Fikrat Taghiyev</span><span class="whitespace-nowrap text-base font-normal">Sep 2015 &ndash; Jun 2020</span></span>GPA 5.0 / 5.0. <br>Mathematics and informatics basics.</li>
-</ol>
+  <div class="about-main">
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>ADA University</h3>
+          <p class="when">Sep 2026 &ndash; Present</p>
+          <p>BS in Information Technology. Coursework so far: SITE1101, CSCI1101.</p>
+        </li>
+        <li>
+          <h3>TDV Baku Turkish Lyceum</h3>
+          <p class="when">Sep 2020 &ndash; Jun 2026</p>
+          <p>GPA 5.0 / 5.0. Special High School Diploma (Golden Badge), plus an Honor Certificate every year. Focus: mathematics, computer science, physics.</p>
+        </li>
+        <li>
+          <h3>School-Lyceum 72 after Fikrat Taghiyev</h3>
+          <p class="when">Sep 2015 &ndash; Jun 2020</p>
+          <p>GPA 5.0 / 5.0. Mathematics and informatics basics.</p>
+        </li>
+      </ol>
+    </section>
 
-<h2 class="mb-4 mt-10 font-display text-3xl sm:mt-14 sm:text-4xl tracking-wider text-gold">Honors and awards</h2>
-<ol class="ml-2 space-y-6 border-l-4 border-gold pl-6">
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2026: ICPC Regional Round</b>Silver (second place award) as ADA U12.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2026: Golden Badge for Special Achievements in Education</b></li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2025: Republican Science Olympiad in Informatics</b>Bronze medal, senior division.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2024: Asia-Pacific Informatics Olympiad</b>Participant.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2024: Republican Science Olympiad in Physics</b>Finalist, junior division.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2023: Azercell Cup Informatics Olympiad</b>Silver medal, senior division.</li>
-<li class="relative before:absolute before:-left-[2.15rem] before:top-2 before:h-4 before:w-4 before:rounded-full before:border-[3px] before:border-gold before:bg-blood before:content-['']"><b class="block text-gold">2022: National Physics Competition</b>Gold medal (1st place).</li>
-</ol>
+    <section id="awards">
+      <h2>Honors and awards</h2>
+      <ol class="awards">
+        <li><span class="year">2026</span><div><h3>ICPC Regional Round</h3><p>Silver (second place award) as ADA U12.</p></div></li>
+        <li><span class="year">2026</span><div><h3>Golden Badge for Special Achievements in Education</h3></div></li>
+        <li><span class="year">2025</span><div><h3>Republican Science Olympiad in Informatics</h3><p>Bronze medal, senior division.</p></div></li>
+        <li><span class="year">2024</span><div><h3>Asia-Pacific Informatics Olympiad</h3><p>Participant.</p></div></li>
+        <li><span class="year">2024</span><div><h3>Republican Science Olympiad in Physics</h3><p>Finalist, junior division.</p></div></li>
+        <li><span class="year">2023</span><div><h3>Azercell Cup Informatics Olympiad</h3><p>Silver medal, senior division.</p></div></li>
+        <li><span class="year">2022</span><div><h3>National Physics Competition</h3><p>Gold medal (1st place).</p></div></li>
+      </ol>
+    </section>
 
-<h2 class="mb-4 mt-10 font-display text-3xl sm:mt-14 sm:text-4xl tracking-wider text-gold">Volunteering</h2>
-<dl class="space-y-4">
-  <div><dt class="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-gold"><span>Community Manager, &quot;Olimpiadaçılara Dəstək&quot;</span><span class="whitespace-nowrap text-base font-normal">Oct 2025 &ndash; Present</span></dt><dd>Organize mock programming contests modeled on the National Olympiad in Informatics, and mentor junior participants in algorithmic thinking and contest strategy.</dd></div>
-  <div><dt class="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-gold"><span>Co-organizer, Hour of Code at Kalbajar District Secondary School No. 37</span><span class="whitespace-nowrap text-base font-normal">Nov 2026</span></dt><dd>Planned and led an introductory coding workshop for 5th-grade students in a 3-person team, at a school with severe hardware shortages.</dd></div>
-</dl>
+    <section id="volunteering">
+      <h2>Volunteering</h2>
+      <div class="roles">
+        <article>
+          <h3>Community Manager, &quot;Olimpiadaçılara Dəstək&quot;</h3>
+          <p class="when">Oct 2025 &ndash; Present</p>
+          <p>Organize mock programming contests modeled on the National Olympiad in Informatics, and mentor junior participants in algorithmic thinking and contest strategy.</p>
+        </article>
+        <article>
+          <h3>Co-organizer, Hour of Code at Kalbajar District Secondary School No. 37</h3>
+          <p class="when">Nov 2026</p>
+          <p>Planned and led an introductory coding workshop for 5th-grade students in a 3-person team, at a school with severe hardware shortages.</p>
+        </article>
+      </div>
+    </section>
 
-<h2 class="mb-4 mt-10 font-display text-3xl sm:mt-14 sm:text-4xl tracking-wider text-gold">Skills and languages</h2>
-<p class="mb-2 text-sm uppercase tracking-widest text-gold">Programming and technical</p>
-<ul class="mb-5 flex flex-wrap gap-2"><li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Python</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">C++</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Java</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">SQL</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">HTML</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">CSS</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Django</li></ul>
-<p class="mb-2 text-sm uppercase tracking-widest text-gold">Other</p>
-<ul class="mb-5 flex flex-wrap gap-2"><li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Problem solving</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Algorithm design</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Teamwork</li></ul>
-<p class="mb-2 text-sm uppercase tracking-widest text-gold">Languages</p>
-<ul class="flex flex-wrap gap-2"><li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Azerbaijani, native</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">English, C1</li>
-<li class="rounded-full border-2 border-gold px-3 py-0.5 text-sm">Turkish, fluent</li></ul>
-<h2 class="mb-4 mt-10 font-display text-3xl sm:mt-14 sm:text-4xl tracking-wider text-gold">Connect</h2>
-<p class="mb-4">The best way to reach me is through LinkedIn. My code is on GitHub.</p>
-<p class="flex flex-wrap gap-3"><a class="inline-block -skew-x-6 bg-gold px-5 py-2 font-display text-xl sm:px-6 sm:text-2xl tracking-wider text-black shadow-[4px_4px_0_#c8203f] transition hover:-translate-y-1" href="" data-linkedin target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="inline-block -skew-x-6 border-2 border-[#f3ead3] px-5 py-2 font-display text-xl sm:px-6 sm:text-2xl tracking-wider text-[#f3ead3] transition hover:-translate-y-1 hover:bg-white/10" href="" data-github>GitHub</a></p>
-<p class="mt-8 sm:mt-10"><a class="inline-block -skew-x-6 bg-gold px-5 py-2 font-display text-xl sm:px-6 sm:text-2xl tracking-wider text-black shadow-[4px_4px_0_#c8203f] transition hover:-translate-y-1" href="game.html">Read my CV as a fight</a></p>
+    <section id="skills">
+      <h2>Skills and languages</h2>
+      <div class="skill-group"><h3>Programming and technical</h3>
+        <ul class="chips"><li>Python</li><li>C++</li><li>Java</li><li>SQL</li><li>HTML</li><li>CSS</li><li>Django</li></ul></div>
+      <div class="skill-group"><h3>Other</h3>
+        <ul class="chips"><li>Problem solving</li><li>Algorithm design</li><li>Teamwork</li></ul></div>
+      <div class="skill-group"><h3>Languages</h3>
+        <ul class="chips"><li>Azerbaijani, native</li><li>English, C1</li><li>Turkish, fluent</li></ul></div>
+    </section>
+
+    <section id="connect" class="connect">
+      <h2>Connect</h2>
+      <p>The best way to reach me is through LinkedIn. My code is on GitHub.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="" data-linkedin target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="" data-github target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-ghost" href="game.html">Read my CV as a fight</a>
+      </div>
+    </section>
+  </div>
+</div>
 </main>
 <footer id="site-footer"></footer>
 <script src="js/links.js"></script>
